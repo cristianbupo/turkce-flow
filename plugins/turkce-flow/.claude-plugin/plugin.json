@@ -1,0 +1,10 @@
+{
+  "name": "turkce-flow",
+  "version": "0.1.0",
+  "description": "Orchestrated flow for a Turkish-learning app: the session model acts as PM (plans, owns design, reviews); role-based worker subagents do the work, with the Teacher on the strongest model because the Turkish content is the hard part. Forked from savvy-flow.",
+  "author": { "name": "cristianbupo", "url": "https://github.com/cristianbupo" },
+  "homepage": "https://github.com/cristianbupo/turkce-flow",
+  "repository": "https://github.com/cristianbupo/turkce-flow",
+  "license": "MIT",
+  "keywords": ["skill", "orchestration", "subagents", "turkish", "language-learning"]
+}

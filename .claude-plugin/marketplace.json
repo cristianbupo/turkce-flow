@@ -1,0 +1,14 @@
+{
+  "name": "turkce-flow",
+  "owner": { "name": "cristianbupo", "url": "https://github.com/cristianbupo" },
+  "metadata": { "description": "Orchestrated Claude Code flow for building a Turkish-learning app, forked from johnnyvizz's savvy-flow." },
+  "plugins": [
+    {
+      "name": "turkce-flow",
+      "source": "./plugins/turkce-flow",
+      "description": "Skill: a PM session plans, hands work to role-based subagents (teacher, planner, designer, backend, reviewer, light) and reviews it. Language quality first.",
+      "version": "0.1.0",
+      "category": "skill"
+    }
+  ]
+}
